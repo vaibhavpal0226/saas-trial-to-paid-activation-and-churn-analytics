@@ -145,7 +145,7 @@ Built a 2-page interactive dashboard:
 * **The Day-1 Onboarding Threshold:** Moving a trial user from 0 to 1 active day increases conversion probability from **26.91% to 40.77% (+13.86% lift)**. Trying 1–2 distinct features stabilizes trial conversion above **40.63%**.
 * **The "Free Value Trap" (`feature_20`):** Non-converting accounts generate **77.25% of overall app usage events** (9,117 events). Non-converters heavily exploit `feature_20` (averaging 49.0 clicks and 82.99 mins duration) to extract value before abandoning the trial without paying.
 * **The Error Rate Paradox:** Statistical hypothesis testing (**Mann-Whitney U, $P = 0.0196$**) proved that converting users hit *more* errors than non-converters. Technical errors serve as a proxy for high engagement—serious buyers test complex workflows, while churned users log off before encountering bugs.
-* **Support Ticket Drop-Off Red Flag:** Support tickets act as a directional early warning signal for churn: 80.00% of accounts that raised a support ticket failed to convert (28 of 35 accounts)**. However, response delays ($P = 0.2416$) and CSAT ratings ($P = 0.7336$) show zero statistical correlation with churn—the ticket submission itself indicates core onboarding friction.
+* **Support Ticket Drop-Off Red Flag:** 80.00% of accounts that raised a support ticket failed to convert (28 of 35 accounts). However, response delays ($P = 0.2416$) and CSAT ratings ($P = 0.7336$) show zero statistical correlation with churn—the ticket submission itself indicates core onboarding friction.
 * **Mid-Tier Packaging Bottleneck:** While the Basic plan achieves a **53.57% conversion rate** in EdTech, the Pro tier underperforms significantly across DevTools (23.81%) and HealthTech (20.00%).
 
 ---
